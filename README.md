@@ -1,52 +1,59 @@
 <div align="center">
 
-# `babz155` <span aria-label="wave">👋</span>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312e81,100:06b6d4&height=190&section=header&text=BABZ155&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SECURITY%20RESEARCH%20%2F%2F%20BUILD%20%2F%2F%20LEARN&descAlignY=60&descSize=15" width="100%" alt="Babz — security research, build, learn" />
 
-### `> curiosity.log --follow`
-
-**Cybersecurity · Security research · Tools that make the terminal interesting**
-
-[![GitHub](https://img.shields.io/badge/GitHub-babz155-111827?style=for-the-badge&logo=github)](https://github.com/babz155)
-[![Focus](https://img.shields.io/badge/FOCUS-AppSec%20%7C%20Recon-00e5a8?style=for-the-badge&logo=linux&logoColor=111827)](#what-im-into)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=67E8F9&center=true&vCenter=true&width=600&lines=Curious+by+default.;Learning+security+by+building.;Exploring+the+web%2C+one+request+at+a+time." alt="Curious by default. Learning security by building. Exploring the web, one request at a time." /></a>
 
 </div>
 
-```console
-┌──(babz㉿lab)-[~/security]
-└─$ whoami
-   curious builder | ethical security enthusiast | lifelong learner
-```
+<table>
+<tr>
+<td width="55%" valign="top">
 
-## `// What I'm into`
+### `$ whoami`
 
-- 🔎 **Web security** — understanding vulnerabilities and how to prevent them
-- 🧭 **Recon & automation** — making repeatable workflows and practical tools
-- 🧪 **Learning by building** — experimenting in labs and documenting discoveries
-- 🐧 **Linux + shell** — where most good investigations begin
-
-## `// Things I've built`
-
-| Project | What it is |
-| --- | --- |
-| [VulnBank](https://github.com/babz155/VulnBank) | A deliberately vulnerable app for safe security practice |
-| [recon-script](https://github.com/babz155/recon-script) | Reconnaissance automation tooling |
-| [KaliLists](https://github.com/babz155/KaliLists) | A collection of security testing lists |
-| [Command-Injection-Payloads](https://github.com/babz155/Command-Injection-Payloads) | Research notes and payload references |
-| [XSS Payloads](https://github.com/babz155/-XSS-Payloads-) | A collection for web security learning and testing |
-
-## `// Toolkit`
-
-![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624)
-![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=4EAA25)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-111827?style=flat-square&logo=burpsuite&logoColor=FF6633)
-![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032)
-
-## `// Current status`
+**Babz** — cybersecurity enthusiast exploring web security, reconnaissance, and practical tooling.
 
 ```text
-[ learning ] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━∞
-[ building ] [ testing in labs ] [ sharing what I learn ]
+┌──[ focus ]──────────────────┐
+│ Web application security    │
+│ Recon & automation          │
+│ Linux · Bash · Python       │
+│ Learn → build → share       │
+└─────────────────────────────┘
 ```
 
-Interested in practical security, thoughtful tooling, and collaborating with people who build responsibly. **All security work belongs in authorized environments.**
+### `$ ls ./featured`
+
+- **[VulnBank](https://github.com/babz155/VulnBank)** — deliberately vulnerable app for safe security practice
+- **[recon-script](https://github.com/babz155/recon-script)** — reconnaissance automation tooling
+- **[KaliLists](https://github.com/babz155/KaliLists)** — security testing lists
+- **[XSS Payloads](https://github.com/babz155/-XSS-Payloads-)** · **[Command Injection Payloads](https://github.com/babz155/Command-Injection-Payloads)** — research collections
+
+</td>
+<td width="45%" valign="top" align="center">
+
+<img src="https://github.com/babz155.png" width="180" alt="Babz's GitHub avatar" />
+
+### `// TOOLKIT`
+
+<img src="https://img.shields.io/badge/LINUX-111827?style=for-the-badge&logo=linux&logoColor=67e8f9" alt="Linux" />
+<img src="https://img.shields.io/badge/BASH-111827?style=for-the-badge&logo=gnubash&logoColor=67e8f9" alt="Bash" />
+<img src="https://img.shields.io/badge/PYTHON-111827?style=for-the-badge&logo=python&logoColor=67e8f9" alt="Python" />
+<img src="https://img.shields.io/badge/BURP%20SUITE-111827?style=for-the-badge&logo=burpsuite&logoColor=67e8f9" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/GIT-111827?style=for-the-badge&logo=git&logoColor=67e8f9" alt="Git" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### `// GITHUB ACTIVITY`
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=babz155&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=c9d1d9&icon_color=a78bfa&ring_color=a78bfa" alt="GitHub profile statistics" />
+<img height="165" src="https://streak-stats.demolab.com?user=babz155&hide_border=true&background=0d1117&ring=a78bfa&fire=67e8f9&currStreakLabel=67e8f9&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub contribution streak" />
+
+**Curiosity is the exploit. Responsible practice is the rule.**
+
+</div>
