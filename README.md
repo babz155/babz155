@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,35:312e81,75:7e22ce,100:06b6d4&height=210&section=header&text=BABZ155&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%7C%20RECON%20%7C%7C%20AUTOMATION%20%7C%7C%20BUILD&descAlignY=60&descSize=15" width="100%" alt="BABZ155 — cybersecurity, recon, automation, and build" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,35:090909,70:BB0000,100:006600&height=210&section=header&text=BABZ155%20🇰🇪&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%7C%20RECON%20%7C%7C%20AUTOMATION%20%7C%7C%20BUILD&descAlignY=60&descSize=15" width="100%" alt="BABZ155 — Kenya, cybersecurity, recon, automation, and build" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=67E8F9&center=true&vCenter=true&width=700&lines=Curious+by+default.;Learning+security+by+building.;Automating+authorized+recon.;One+request+at+a+time." alt="Curious by default. Learning security by building. Automating authorized recon." /></a>
 
@@ -92,6 +92,6 @@ Cybersecurity enthusiast and hands-on builder focused on web security, reconnais
 
 ### Stay curious. Build with purpose. Test responsibly.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:09090f&height=130&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for visiting" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:006600,50:BB0000,100:090909&height=130&section=footer&text=Thanks%20for%20visiting%20🇰🇪&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for visiting" />
 
 </div>
