@@ -14,6 +14,8 @@
 
 ## Hi, I'm Babz
 
+🇰🇪 **Kenya**
+
 Cybersecurity enthusiast and hands-on builder focused on web security, reconnaissance, and practical automation. I work with a **learn-build-break responsibly** mindset and test only in authorized environments.
 
 ```text
